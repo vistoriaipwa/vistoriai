@@ -20,9 +20,15 @@
   <link rel="stylesheet" href="css/app.css">
 </head>
 <body>
-  <div id="app" aria-live="polite">
-    <div class="abertura"><img src="icons/logo-256.png" alt="" width="96" height="96"></div>
+  <div id="abertura" class="abertura" role="img" aria-label="Vistoriai">
+    <div class="abertura-logo">
+      <span class="abertura-anel" aria-hidden="true"></span>
+      <img src="icons/logo-256.png" alt="" width="128" height="128">
+    </div>
+    <p class="abertura-nome" aria-hidden="true"><span>V</span><span>I</span><span>S</span><span>T</span><span>O</span><span>R</span><span>I</span><span class="ai">A</span><span class="ai">I</span></p>
+    <p class="abertura-frase" aria-hidden="true">Controle de obras</p>
   </div>
+  <div id="app" aria-live="polite"></div>
   <div id="avisos" class="avisos" aria-live="assertive"></div>
 
   <script src="js/config.js"></script>
