@@ -1,0 +1,25 @@
+{
+  "id": "./",
+  "name": "Vistoriai — controle de obras",
+  "short_name": "Vistoriai",
+  "description": "Controle de obras por códigos de foto: percentual concluído, cronograma e triagem do WhatsApp.",
+  "lang": "pt-BR",
+  "dir": "ltr",
+  "start_url": "./#/painel",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1E3A56",
+  "theme_color": "#1E3A56",
+  "categories": ["business", "productivity"],
+  "icons": [
+    { "src": "icons/icon-192.png",     "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png",     "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Modo campo", "short_name": "Campo", "url": "./#/campo", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Triagem", "short_name": "Triagem", "url": "./#/triagem", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}
