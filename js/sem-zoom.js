@@ -1,0 +1,1 @@
+const podeZoom=e=>!!e?.closest?.(".pode-zoom");for(const e of["gesturestart","gesturechange","gestureend"])document.addEventListener(e,t=>{podeZoom(t.target)||t.preventDefault()},{passive:!1});document.addEventListener("touchmove",e=>{e.touches.length>1&&!podeZoom(e.target)&&e.preventDefault()},{passive:!1});
