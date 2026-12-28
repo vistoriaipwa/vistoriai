@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Política de privacidade · Vistoriai</title>
+  <meta name="description" content="Como o Vistoriai trata os dados de quem usa o app e de quem manda fotos pelo WhatsApp.">
+  <meta name="theme-color" content="#1E3A56">
+  <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+  <link rel="stylesheet" href="css/privacidade.css">
+</head>
+<body>
+  <header class="topo">
+    <img src="icons/logo-256.png" alt="" width="40" height="40">
+    <p class="marca">VISTORIA<span>I</span></p>
+  </header>
+
+  <main>
+    <h1>Política de privacidade</h1>
+    <p class="atualizado">Atualizada em 27 de dezembro de 2026.</p>
+
+    <p>O Vistoriai é um aplicativo para acompanhar o andamento de obras pelos códigos das fotos tiradas no canteiro.
+      Esta página explica quais dados ele guarda, para quê, com quem eles são compartilhados e como pedir que sejam apagados.
+      Ela vale para quem usa o app e para quem manda fotos pelo WhatsApp para o número do Vistoriai.</p>
+
+    <h2>Quem é o responsável</h2>
+    <p>O responsável pelos dados é quem administra o Vistoriai. Para qualquer pedido sobre os seus dados, escreva para
+      <a id="contato" href="mailto:thiagon.nakazato@gmail.com">thiagon.nakazato@gmail.com</a>.</p>
+
+    <h2>Quais dados o app guarda</h2>
+    <ul>
+      <li><strong>Conta:</strong> nome, e-mail e senha (guardada de forma cifrada) de quem entra no app. Quem entra com a conta Google
+        compartilha nome, e-mail e foto da conta. A foto fica só no aparelho da pessoa, nunca no servidor.</li>
+      <li><strong>Obras:</strong> nome, código, etapas, pesos, cronograma, valores e o local da obra, cadastrados pelo dono.</li>
+      <li><strong>Códigos das fotos:</strong> o código, a data, a etapa, a observação e quem registrou.</li>
+      <li><strong>Fotos dos pontos de foto:</strong> só a última foto aceita de cada ponto fica guardada, numa pasta privada.
+        As anteriores são substituídas. Junto vai o local do aparelho no momento da foto (latitude e longitude), para conferir se foi tirada na obra.
+        A foto é reduzida e perde os dados da câmera antes de sair do aparelho.</li>
+      <li><strong>Equipe:</strong> nome e e-mail de quem entrou numa obra por convite, e o papel de cada um.</li>
+      <li><strong>Avisos no celular:</strong> o endereço de avisos que o navegador cria, se a pessoa ligar os avisos.</li>
+      <li><strong>Histórico:</strong> as mudanças de situação dos códigos (quem validou ou rejeitou e quando).</li>
+    </ul>
+
+    <h2>Mensagens do WhatsApp</h2>
+    <ul>
+      <li>Só são aceitas mensagens dos números que o dono da obra cadastrou no app. As demais são descartadas,
+        e fica só um registro técnico de que chegaram (número e data).</li>
+      <li>Das mensagens aceitas, o app guarda o número de telefone, o nome que aparece no WhatsApp, a legenda e a data.</li>
+      <li>A imagem só é baixada quando a legenda indica um ponto de foto (ex.: "P01"), para a análise descrita abaixo.
+        As outras fotos não são baixadas nem guardadas: ficam apenas no WhatsApp.</li>
+      <li>O app não responde nem envia mensagens pelo WhatsApp.</li>
+    </ul>
+
+    <h2>Para que os dados são usados</h2>
+    <p>Somente para o funcionamento do app: mostrar o andamento das obras, conferir os códigos das fotos, calcular percentuais,
+      gerar relatórios e avisar quem usa o app. Os dados não são vendidos, não são usados para publicidade e não são repassados a terceiros
+      além dos serviços listados a seguir, que fazem o app funcionar.</p>
+
+    <h2>Serviços usados pelo app</h2>
+    <ul>
+      <li><strong>Supabase:</strong> banco de dados, login e pasta privada das fotos dos pontos.</li>
+      <li><strong>GitHub Pages:</strong> hospedagem do site do app (não recebe dados das obras).</li>
+      <li><strong>Google:</strong> login com a conta Google, para quem escolher essa opção.</li>
+      <li><strong>Google Gemini e Groq (inteligência artificial):</strong> recebem a foto nova e a anterior de um ponto de foto, para comparar o andamento,
+        e, quando o usuário pede uma sugestão de etapa, apenas o texto da legenda e os nomes das etapas. No plano gratuito, o Google pode usar esse
+        conteúdo para melhorar os serviços dele. Por isso, evite fotografar pessoas, documentos ou placas de carro nos pontos de foto.</li>
+      <li><strong>Meta (WhatsApp):</strong> entrega ao app as mensagens mandadas para o número do Vistoriai.</li>
+      <li><strong>Serviço de avisos do navegador</strong> (Google, Apple ou Mozilla, conforme o aparelho): entrega os avisos no celular.</li>
+    </ul>
+
+    <h2>Quem vê os dados</h2>
+    <p>Cada conta vê só as próprias obras e as obras em que foi chamada para a equipe. Quem entra pelo convite vê a obra, mas não vê valores,
+      medição nem os telefones do WhatsApp. Essas regras ficam no banco de dados, e não só no aparelho. O dono pode gerar um link para o cliente
+      acompanhar a obra, que vale por 7 dias e não mostra o local das fotos.</p>
+
+    <h2>Por quanto tempo</h2>
+    <ul>
+      <li>Os dados de uma obra ficam guardados enquanto a obra existir no app. Apagar a obra apaga as etapas, os códigos, o histórico e as fotos dela.</li>
+      <li>Uma cópia de segurança criptografada é feita toda semana e guardada por 90 dias. Depois desse prazo, os dados apagados somem também das cópias.</li>
+    </ul>
+
+    <h2 id="apagar">Como apagar os seus dados</h2>
+    <ul>
+      <li><strong>Quem usa o app:</strong> apague a obra em Obras, ou peça a exclusão da conta e de todos os dados pelo e-mail
+        <a href="mailto:thiagon.nakazato@gmail.com">thiagon.nakazato@gmail.com</a>. O pedido é atendido em até 15 dias.</li>
+      <li><strong>Quem mandou foto pelo WhatsApp:</strong> peça pelo mesmo e-mail, informando o seu número de telefone.
+        Os registros com esse número são apagados em até 15 dias.</li>
+      <li><strong>Avisos no celular:</strong> desligue em Conta, e o endereço de avisos é apagado na hora.</li>
+    </ul>
+
+    <h2>Seus direitos</h2>
+    <p>Conforme a Lei Geral de Proteção de Dados (Lei 13.709/2018), você pode pedir para saber quais dados seus estão guardados,
+      corrigir, apagar ou receber uma cópia deles. Basta escrever para o e-mail acima.</p>
+
+    <h2>Mudanças nesta política</h2>
+    <p>Se esta política mudar, a data no alto da página é atualizada.</p>
+
+    <p class="voltar"><a href="./">Abrir o Vistoriai</a></p>
+  </main>
+</body>
+</html>
